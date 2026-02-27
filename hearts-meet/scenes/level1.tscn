@@ -1,0 +1,50 @@
+[gd_scene load_steps=4 format=3 uid="uid://dgqg4hsedqwye"]
+
+[ext_resource type="Texture2D" uid="uid://lips4perocv1" path="res://assets/animations/platforms.png" id="1_g2h75"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wwpf4"]
+texture = ExtResource("1_g2h75")
+margins = Vector2i(3, 0)
+texture_region_size = Vector2i(20, 18)
+1:2/0 = 0
+1:1/0 = 0
+0:1/0 = 0
+2:1/0 = 0
+2:2/0 = 0
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-0.899294, 0.539577, -0.359718, -1.79859, 8, -1.61873, 8, 8, -0.539576, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -1.43887, 8, -1.25901, 8, 5.75548, -8, 5.57562)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(7.55407, -7.73392, 7.37421, 7.37421, -8.09364, 7.19435, -8.2735, -7.91378)
+5:2/0 = 0
+4:2/0 = 0
+6:2/0 = 0
+8:1/0 = 0
+8:2/0 = 0
+7:2/0 = 0
+7:1/0 = 0
+10:1/0 = 0
+10:2/0 = 0
+11:1/0 = 0
+11:2/0 = 0
+9:1/0 = 0
+9:0/0 = 0
+8:0/0 = 0
+7:0/0 = 0
+6:0/0 = 0
+5:0/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_m7ahb"]
+tile_size = Vector2i(21, 21)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_wwpf4")
+
+[node name="TileMapLayer" type="TileMapLayer"]
+tile_set = SubResource("TileSet_m7ahb")
